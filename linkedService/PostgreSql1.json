@@ -14,7 +14,7 @@
 					"referenceName": "AzureKeyVault1",
 					"type": "LinkedServiceReference"
 				},
-				"secretName": "postgres-password"
+				"secretName": "neon-postgres-pswd"
 			},
 			"sslMode": 2,
 			"authenticationType": "Basic"
